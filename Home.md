@@ -1,4 +1,3 @@
-# User Guide #
 The Jipc project provides APIs for easy inter-process communication using well know Java-APIs like Channels and Streams. The central interface is `JslipcPipe`:
 
 ```
@@ -18,7 +17,7 @@ public interface JslipcPipe {
 }
 ```
 
-The pipe just provides a source and sink channel. Most pipes - except for the [SharedMemoryPipe](#SharedMemoryPipe.md) - are not blocking, so the channels won't block either. But sometimes it is comfortable to have blocking operations, and that's what the `JipcChannelInputStream` resp. the `JipcChannelOutputStream` is good for. These stream classes also support timeouts, so you don't have to wait endlessly. The following sections will describe the available pipe types and their properties. Look at the [examples page](Examples.md) for some usage scenarios.
+The pipe just provides a source and sink channel. Most pipes - except for the [SharedMemoryPipe](#SharedMemoryPipe) - are not blocking, so the channels won't block either. But sometimes it is comfortable to have blocking operations, and that's what the `JipcChannelInputStream` resp. the `JipcChannelOutputStream` is good for. These stream classes also support timeouts, so you don't have to wait endlessly. The following sections will describe the available pipe types and their properties. Look at the [examples page](../Examples) for some usage scenarios.
 
 ## FilePipe ##
 This is - technically - the simplest of all pipes. Two files are used for communication, one for each channel. Writing to the channel means appending to the file, where the reader just reads the file front of. It is easy to handle, and not slower than regular file I/O. The price is, that the file grows on every write and does not shrink on reads. So it is not the perfect choice for long conversations. The FilePipe is used internally by the JslipPipeServer and -Client for connection set up. The FilePipe may be created by providing the needed two files, or a directory (where to create the files in) and the role of the endpoint. The roles yin and yang do not have any special semantics, the two endpoints of the pipe just must have complementary roles. The usage is shown in the FilePipeExample.
