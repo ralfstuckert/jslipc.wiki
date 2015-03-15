@@ -1,0 +1,1 @@
+<p align="center"><img src="https://github.com/ralfstuckert/jslipc/raw/master/org.jslipc/javadoc/resources/jslipcLogoSmall.png"/></p>
