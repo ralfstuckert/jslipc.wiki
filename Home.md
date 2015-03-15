@@ -1,4 +1,4 @@
-The Jipc project provides APIs for easy inter-process communication using well know Java-APIs like Channels and Streams. The central interface is `JslipcPipe`:
+The Jslipc project provides APIs for easy inter-process communication using well know Java-APIs like Channels and Streams. The central interface is `JslipcPipe`:
 
 ```
 public interface JslipcPipe {
