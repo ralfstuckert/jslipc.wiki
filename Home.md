@@ -25,7 +25,7 @@ This is - technically - the simplest of all pipes. Two files are used for commun
 ## ChunkFilePipe ##
 The ChunkFilePipe's idea is to eliminate the [FilePipe's](#FilePipe.md) drawback to waste disk space. The ChunkFilePipe uses a directory for each of the two pipe channels. Every time a chunk of data is written to the channel, a file is created in the channel directory containing that data. If a chunk is read by the reader, this (consumed) chunk file is removed. Means reading the channel releases disk space. The set up of the ChunkFilePipe is similar two [FilePipe](#FilePipe.md), means you can either specify the two needed directories, or a directory and role which is used to set up the two directories.
 
-## SharedMemoryPipe ##
+## <a name="SharedMemoryPipe"/>SharedMemoryPipe ##
 As the name says, shared memory is used for communication between the pipe's endpoints. The shared memory is set up mapping a file into memory. In this piece of memory, two bounded buffers are established which represent the two channels. Once mapped, this pipe is quite fast. But since the buffers are bounded, this pipe may block on reads to an empty buffer, resp. writes to a full buffer.
 
 ## JslipcFileServer and -Client ##
