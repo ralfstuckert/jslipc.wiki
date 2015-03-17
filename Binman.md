@@ -1,6 +1,6 @@
 Most of the Jslipc pipes are file based, and a file is a resource which does not automatically vanish if the process using it dies. In order to give developers a hand when it comes to cleaning up, Jslipc provides some functionality to deal with that, represented by the interface `JslipcBinman`:
 
-```
+```java
 public interface JslipcBinman extends Closeable {
 
     /**
