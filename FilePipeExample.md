@@ -1,6 +1,6 @@
 The **FilePipe** example demonstrate the scenario sketched in the [[examples overview|Examples]] using a JslipcFilePipe. Both Ernie and Bert run in their own process. Let's see Bert first. Bert creates a directory, sets up a FilePipe with this directoy and the role Yin, and starts talking using the pipe:
 
-```
+```java
 public class BertWithFilePipe {
 
 	public static void main(String[] args) throws Exception {
@@ -17,7 +17,7 @@ public class BertWithFilePipe {
 
 Ernie's part is quite similar, but he uses the Yang to set up the pipe. The role does not have special semantics, except that the two endpoints of the pipe must have complementary roles:
 
-```
+```java
 public class ErnieWithFilePipe {
 
 	public static void main(String[] args) throws Exception {
