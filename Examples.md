@@ -2,7 +2,7 @@ The Jipc project provides APIs for easy inter-process communication using well k
 
 The scenario in these examples is always the same: [Ernie and Bert](http://en.wikipedia.org/wiki/Bert_and_Ernie) are talking to each other using a pipe. Let's see Bert's part first. Bert uses a pipe to set up In- and OutputStreams, and uses them to talk to Ernie. He sends _"Hi Ernie, how are you?"_, and waits for a reply from Ernie:
 
-```
+```java
 public class Bert {
 
 	public void talkToErnie(final JslipcPipe pipe) throws IOException {
@@ -44,7 +44,7 @@ public class Bert {
 
 Ernie's setup is quite similar, except that he first waits for the message from Bert, and replies _"I'm fine"_:
 
-```
+```java
 public class Ernie {
 
 	public void talkToBert(JslipcPipe pipe) throws IOException {
