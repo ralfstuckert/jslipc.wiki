@@ -99,6 +99,6 @@ I will reply: 'I'm fine'
 
 The following examples will demonstrate this usage scenario using different kinds of pipes:
 
-  * **FilePipeExample**
-  * **PipeServerExample**
-  * **PipeUrlConnectionExample**
+  * **[[FilePipeExample]]**
+  * **[[PipeServerExample]]**
+  * **[[PipeUrlConnectionExample]]**
