@@ -5,47 +5,47 @@ Since it is not a good idea to wait indefinitely on blocking operations, Jslipc 
 Lets pimp up our [[Ernie and Bert|Examples]] example classes with timeouts:
 
 ```java
-        ...
-        // set up streams
-        JslipcChannelOutputStream out = new JslipcChannelOutputStream(pipe.sink());
-        JslipcChannelInputStream in = new JslipcChannelInputStream(pipe.source());
+     ...
+     // set up streams
+     JslipcChannelOutputStream out = new JslipcChannelOutputStream(pipe.sink());
+     JslipcChannelInputStream in = new JslipcChannelInputStream(pipe.source());
 
-        // setup timeouts
-        out.setTimeout(10000); // 10 seconds
-        in.setTimeout(10000); // 10 seconds
-        ...
+     // setup timeouts
+     out.setTimeout(10000); // 10 seconds
+     in.setTimeout(10000); // 10 seconds
+     ...
 ```
 
 [[JSlipcPipeClient and -Server|PipeServerExample]] do also support (read/write-) timeouts. But since the are an analogy to Socket and ServerSocket, they additionally have connect- resp. accept-timeouts:
 
 ```java
 public class BertWithPipeServer {
-        ...
-        JslipcPipeServer server = new JslipcPipeServer(connectDir, pipeDir);
-        // setup timeouts
-        server.setAcceptTimeout(10000); // timeout for accepting new connections
-        server.setTimeout(10000); // timeout for an incoming connection to proceed
-        ...
+     ...
+     JslipcPipeServer server = new JslipcPipeServer(connectDir, pipeDir);
+     // setup timeouts
+     server.setAcceptTimeout(10000); // timeout for accepting new connections
+     server.setTimeout(10000); // timeout for an incoming connection to proceed
+     ...
 ```
 
 ```java
 public class ErnieWithPipeClient {
-        ...
-        JslipcPipeClient client = new JslipcPipeClient(directory);
-        // setup timeouts
-        client.setTimeout(10000); // connect-timeout
-        ...
+     ...
+     JslipcPipeClient client = new JslipcPipeClient(directory);
+     // setup timeouts
+     client.setTimeout(10000); // connect-timeout
+     ...
 ```
 
 The connect- and read-timeout defined by the java URLConnection class is also supported in [[Jslipc PipeURLConnection|PipeUrlConnectionExample]]:
 
 ```java
 public class ErnieWithURLConnection {
-        ...
-        URL url = new URL("jslipc://./server/connect?accept-types=ChunkFilePipe");
-        URLConnection connection = url.openConnection();
-        // setup timeouts
-        connection.setConnectTimeout(10000);
-        connection.setReadTimeout(10000);
-        ...
+     ...
+     URL url = new URL("jslipc://./server/connect?accept-types=ChunkFilePipe");
+     URLConnection connection = url.openConnection();
+     // setup timeouts
+     connection.setConnectTimeout(10000);
+     connection.setReadTimeout(10000);
+     ...
 ```
