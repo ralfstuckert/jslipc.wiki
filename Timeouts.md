@@ -2,9 +2,9 @@ The Jslipc API supports various blocking operations: streams waiting on a read o
 
 Since it is not a good idea to wait indefinitely on blocking operations, Jslipc supports timeouts for all blocking operations. In order to ease up finding all locations where you may specify a timeout, an interface TimeoutAware was introduced. It just defines two methods 'getTimeout()' and 'setTimeout()'.
 
-Lets pimp up our [Ernie and Bert](Examples.md) example classes with timeouts:
+Lets pimp up our [[Ernie and Bert|Examples]] example classes with timeouts:
 
-```
+```java
         ...
         // set up streams
         JslipcChannelOutputStream out = new JslipcChannelOutputStream(pipe.sink());
@@ -16,9 +16,9 @@ Lets pimp up our [Ernie and Bert](Examples.md) example classes with timeouts:
         ...
 ```
 
-[JSlipcPipeClient and -Server](PipeServerExample.md) do also support (read/write-) timeouts. But since the are an analogy to Socket and ServerSocket, they additionally have connect- resp. accept-timeouts:
+[[JSlipcPipeClient and -Server|PipeServerExample]] do also support (read/write-) timeouts. But since the are an analogy to Socket and ServerSocket, they additionally have connect- resp. accept-timeouts:
 
-```
+```java
 public class BertWithPipeServer {
         ...
         JslipcPipeServer server = new JslipcPipeServer(connectDir, pipeDir);
@@ -28,7 +28,7 @@ public class BertWithPipeServer {
         ...
 ```
 
-```
+```java
 public class ErnieWithPipeClient {
         ...
         JslipcPipeClient client = new JslipcPipeClient(directory);
@@ -37,9 +37,9 @@ public class ErnieWithPipeClient {
         ...
 ```
 
-The connect- and read-timeout defined by the java URLConnection class is also supported in [Jslipc PipeURLConnection](PipeUrlConnectionExample.md):
+The connect- and read-timeout defined by the java URLConnection class is also supported in [[Jslipc PipeURLConnection|PipeUrlConnectionExample]]:
 
-```
+```java
 public class ErnieWithURLConnection {
         ...
         URL url = new URL("jslipc://./server/connect?accept-types=ChunkFilePipe");
