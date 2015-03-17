@@ -1,4 +1,4 @@
-The **FilePipe** example demonstrate the scenario sketched in the [examples overview](Examples.md) using a JslipcFilePipe. Both Ernie and Bert run in their own process. Let's see Bert first. Bert creates a directory, sets up a FilePipe with this directoy and the role Yin, and starts talking using the pipe:
+The **FilePipe** example demonstrate the scenario sketched in the [[examples overview|Examples]] using a JslipcFilePipe. Both Ernie and Bert run in their own process. Let's see Bert first. Bert creates a directory, sets up a FilePipe with this directoy and the role Yin, and starts talking using the pipe:
 
 ```
 public class BertWithFilePipe {
