@@ -1,8 +1,8 @@
-The **PipeServer** example demonstrate the scenario sketched in the [examples overview](Examples.md) using a JslipcPipeServer and -Client. The PipeServer is an analogy to ServerSocket, so it is designed to accept and handle multiple requests for setting up a new pipe. In our Ernie/Bert scenario only one pipe is set up, so using a server may be a lil' oversized ;-)
+The **PipeServer** example demonstrate the scenario sketched in the [[examples overview|Examples]] using a JslipcPipeServer and -Client. The PipeServer is an analogy to ServerSocket, so it is designed to accept and handle multiple requests for setting up a new pipe. In our Ernie/Bert scenario only one pipe is set up, so using a server may be a lil' oversized ;-)
 
 Both Ernie and Bert run in their own process. Let's see Bert first. Bert creates the server connection- and pipe-directory, waits for an incoming pipe request, and uses the pipe to talk to Ernie:
 
-```
+```java
 public class BertWithPipeServer {
 	
 	public static void main(String[] args) throws Exception {
@@ -27,7 +27,7 @@ public class BertWithPipeServer {
 
 Ernie's part is a bit different. He also creates the connection directory (that's necessary if the Client - Ernie - is started before the server), and create a JslipcPipClient. After that he uses the client to connect to the server, and starts talking to Bert via the pipe:
 
-```
+```java
 public class ErnieWithPipeClient {
 	
 	public static void main(String[] args) throws Exception {
