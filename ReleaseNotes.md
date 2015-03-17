@@ -3,9 +3,9 @@
 # Version 0.2.3 #
 
 **Fixes**
-  * [Issue 18](../../issues/18): Rename ServerDir to a less misleading name
-  * [Issue 19](../../issues/19): Support for ServerDir in JSlipPipeServer and -Client
-  * [Issue 20](../../issues/20): Add examples for using timeouts
+  * [Issue 18](../issues/18): Rename ServerDir to a less misleading name
+  * [Issue 19](../issues/19): Support for ServerDir in JSlipPipeServer and -Client
+  * [Issue 20](../issues/20): Add examples for using timeouts
 
 
 ---
@@ -14,27 +14,27 @@
 ## Version 0.2.2 ##
 
 **Fixes**
-  * [Issue 17](../../issues/17): Server directory utility
+  * [Issue 17](../issues/17): Server directory utility
 
 ---
 
 ## Version 0.2.1 ##
 
 **Fixes**
-  * [Issue  4](../../issues/4): Add logging
-  * [Issue 14](../../issues/14): JslipcPipeURLConnection should support request properties
-  * [Issue 15](../../issues/15): pipe.cleanUpOnClose() works only if source() and sink() has been called
-  * [Issue 16](../../issues/16): JslipcPipeServer should separate timeouts for accept and connect
+  * [Issue  4](../issues/4): Add logging
+  * [Issue 14](../issues/14): JslipcPipeURLConnection should support request properties
+  * [Issue 15](../issues/15): pipe.cleanUpOnClose() works only if source() and sink() has been called
+  * [Issue 16](../issues/16): JslipcPipeServer should separate timeouts for accept and connect
 
 ---
 
 ## Version 0.2.0 ##
 
 **News**
-  * Jslipc no longer depends on Java7, see [Issue 13](../../issues/13)
+  * Jslipc no longer depends on Java7, see [Issue 13](../issues/13)
 
 **Fixes**
-  * [Issue 13](../../issues/13): Jslipc should bw compatible to Java 6
+  * [Issue 13](../issues/13): Jslipc should bw compatible to Java 6
 
 **To Adapt**
   * Some signatures have slightly changed since InterruptedByTimeoutException has been replaced by InteruptedException.
@@ -44,12 +44,12 @@
 ## Version 0.1.0 ##
 
 **News**
-  * Jslipc URLConnection, see [Issue 11](../../issues/11)
-  * support for timeouts, see [Issue 12](../../issues/12)
+  * Jslipc URLConnection, see [Issue 11](../issues/11)
+  * support for timeouts, see [Issue 12](../issues/12)
 
 **Fixes**
-  * [Issue 11](../../issues/11): Provide a JipcPipe based URLConnection and protocol handler
-  * [Issue 12](../../issues/12): support for (read- and connect-) timeouts
+  * [Issue 11](../issues/11): Provide a JipcPipe based URLConnection and protocol handler
+  * [Issue 12](../issues/12): support for (read- and connect-) timeouts
 
 **To Adapt**
   * project and package structure has been renamed to jslipc
@@ -61,11 +61,11 @@
 ## Version 0.0.7 ##
 
 **News**
-  * Equivalent to ServerSocket, see [Issue9](../../issues/9)
+  * Equivalent to ServerSocket, see [Issue9](../issues/9)
 
 **Fixes**
-  * [Issue 9](../../issues/9):  Equivalent to ServerSocket
-  * [Issue 10](../../issues/10): JicpChannelInputStream and -OutputStream does not delegate close() to underlying channel
+  * [Issue 9](../issues/9):  Equivalent to ServerSocket
+  * [Issue 10](../issues/10): JicpChannelInputStream and -OutputStream does not delegate close() to underlying channel
 
 **To Adapt**
   * reorganized package hierarchy
@@ -75,28 +75,28 @@
 ## Version 0.0.6 ##
 
 **News**
-  * new chunk file based pipe (ChunkFilePipe), see [Issue 8](../../issues/8)
+  * new chunk file based pipe (ChunkFilePipe), see [Issue 8](../issues/8)
 
 **Fixes**
-  * [Issue 8](../../issues/8): Chunk based file channel and pipe
+  * [Issue 8](../issues/8): Chunk based file channel and pipe
 
 ---
 
 ## Version 0.0.5 ##
 
 **Fixes**
-  * [issue 2](../../issues/2): Documentation / Examples
-  * [issue 3](../../issues/3): Provide release notes
-  * [issue 6](../../issues/6): JipcBinman implementations should use File.deleteOnExit()
-  * [issue 7](../../issues/7): Provide SHA1 checksum for download
+  * [issue 2](../issues/2): Documentation / Examples
+  * [issue 3](../issues/3): Provide release notes
+  * [issue 6](../issues/6): JipcBinman implementations should use File.deleteOnExit()
+  * [issue 7](../issues/7): Provide SHA1 checksum for download
 
 ---
 
 ### Version 0.0.4 ###
 
 **Fixes**
-  * [issue 1](../../issues/1): Pipes/Channels should be enabled to clean up all resources on close
-  * [issue 5](../../issues/5): JipcRole Client and Server are confusing
+  * [issue 1](../issues/1): Pipes/Channels should be enabled to clean up all resources on close
+  * [issue 5](../issues/5): JipcRole Client and Server are confusing
 
 ---
 
