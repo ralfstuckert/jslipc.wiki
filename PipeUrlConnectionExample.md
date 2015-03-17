@@ -2,7 +2,7 @@ A lot of intermediate communication protocols and APIs are based on URLConnectio
 
 Ernie just sets up an URL with the protocol _jslipc_ and the path of the server connection directory. He also specifies, what kind of pipe(s) he will accept, but this is optional. After that, he just uses the URLConnection's streams to talk to Bert:
 
-```
+```java
 public class ErnieWithURLConnection {
 	
 	public static void main(String[] args) throws Exception {
