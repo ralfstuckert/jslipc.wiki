@@ -2,7 +2,7 @@ When you are dealing with client/server architectures, you need some kind of add
 
 But in order to (re-)use always the same file/directory, you must provide appropriate clean up, otherwise you may get in conflict with old communication traces. Jslipc [[Binman]] gives it best to clean up old data when a stream or pipe is closed. But there is no way to make this safe. Even if you close all streams and releases all files, there are chances that you cannot delete a file... a common problem on windows platforms.
 
-The only way to cope with that problem, is to always use a **new** file or directory. But how does a client know, which directory to use, when the server creates a new one every time. That's where HomeDir comes into play (see [issue #17](../../issues/17). This utility allows client and server to use ONE directory as the shared information needed to set up a client server pipeline.
+The only way to cope with that problem, is to always use a **new** file or directory. But how does a client know, which directory to use, when the server creates a new one every time. That's where HomeDir comes into play (see [issue #17](../issues/17). This utility allows client and server to use ONE directory as the shared information needed to set up a client server pipeline.
 
 Method `create(File)` tries to create a new (sub-) directory in the directory shared by client and server. The name of this directory is hold in a special file called `host.lock`, which is locked by the host. The created directory will be the active host directory as long as the host process lives (holds the file lock), or the HostDir is closed.
 
