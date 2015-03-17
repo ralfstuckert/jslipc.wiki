@@ -1,6 +1,6 @@
 The Jslipc project provides APIs for easy inter-process communication using well know Java-APIs like Channels and Streams. The central interface is `JslipcPipe`:
 
-```
+```java
 public interface JslipcPipe {
 
 	/**
